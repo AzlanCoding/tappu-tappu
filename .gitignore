@@ -1,0 +1,8 @@
+node_modules/
+.parcel-cache/
+dist/
+*.pem
+*.zip
+*.kra-autosave.kra
+*.kra~
+Rin Len Webcam Example.kra

@@ -1,0 +1,450 @@
+[
+  {
+    "title": "ストリートライト",
+    "artist": "加賀(ネギシャワーP)",
+    "url:": "https://piapro.jp/t/DPXV",
+    "textAliveHistURL": "https://textalive.jp/lyrics/piapro.jp%2Ft%2FULcJ%2F20250205120202",
+    "textAliveData": [
+      "https://piapro.jp/t/ULcJ/20250205120202",
+      {
+        "video": {
+          "beatId": 4694275,
+          "chordId": 2830730,
+          "repetitiveSegmentId": 2946478,
+          "lyricId": 67810,
+          "lyricDiffId": 20654
+        }
+      }
+    ],
+    "difficulty": "Intermediate",
+    "wordSpeed": 1500,
+    "wordMappingVariance": 300,
+    "segmentationColoursData": {
+      "0": {
+        "r": 108,
+        "g": 212,
+        "b": 255
+      },
+      "3290": {
+        "r": 129,
+        "g": 104,
+        "b": 209
+      },
+      "11252": {
+        "r": 249,
+        "g": 181,
+        "b": 94
+      },
+      "21284": {
+        "r": 108,
+        "g": 212,
+        "b": 255
+      },
+      "25339": {
+        "r": 147,
+        "g": 0,
+        "b": 19
+      },
+      "28160": {
+        "r": 59,
+        "g": 109,
+        "b": 210
+      },
+      "28835": {
+        "r": 215,
+        "g": 102,
+        "b": 108
+      },
+      "30939": {
+        "r": 249,
+        "g": 181,
+        "b": 94
+      },
+      "35860": {
+        "r": 249,
+        "g": 181,
+        "b": 94
+      },
+      "37410": {
+        "r": 147,
+        "g": 0,
+        "b": 19
+      },
+      "41415": {
+        "r": 108,
+        "g": 212,
+        "b": 255
+      },
+      "45618": {
+        "r": 59,
+        "g": 109,
+        "b": 210
+      },
+      "49120": {
+        "r": 249,
+        "g": 181,
+        "b": 94
+      },
+      "54577": {
+        "r": 129,
+        "g": 104,
+        "b": 209
+      },
+      "59965": {
+        "r": 108,
+        "g": 212,
+        "b": 255
+      },
+      "63554": {
+        "r": 129,
+        "g": 104,
+        "b": 209
+      },
+      "64860": {
+        "r": 129,
+        "g": 104,
+        "b": 209
+      },
+      "68420": {
+        "r": 59,
+        "g": 109,
+        "b": 210
+      },
+      "69713": {
+        "r": 249,
+        "g": 181,
+        "b": 94
+      },
+      "72575": {
+        "r": 129,
+        "g": 104,
+        "b": 209
+      },
+      "76631": {
+        "r": 147,
+        "g": 0,
+        "b": 19
+      },
+      "80820": {
+        "r": 129,
+        "g": 104,
+        "b": 209
+      },
+      "84895": {
+        "r": 215,
+        "g": 102,
+        "b": 108
+      },
+      "88930": {
+        "r": 108,
+        "g": 212,
+        "b": 255
+      },
+      "90520": {
+        "r": 249,
+        "g": 181,
+        "b": 94
+      },
+      "92540": {
+        "r": 147,
+        "g": 0,
+        "b": 19
+      },
+      "95075": {
+        "r": 59,
+        "g": 109,
+        "b": 210
+      },
+      "97140": {
+        "r": 215,
+        "g": 102,
+        "b": 108
+      },
+      "98640": {
+        "r": 249,
+        "g": 181,
+        "b": 94
+      },
+      "105090": {
+        "r": 147,
+        "g": 0,
+        "b": 19
+      },
+      "108691": {
+        "r": 137,
+        "g": 106,
+        "b": 159
+      },
+      "114050": {
+        "r": 129,
+        "g": 104,
+        "b": 209
+      },
+      "119508": {
+        "r": 249,
+        "g": 181,
+        "b": 94
+      },
+      "123014": {
+        "r": 129,
+        "g": 104,
+        "b": 209
+      },
+      "127910": {
+        "r": 215,
+        "g": 102,
+        "b": 108
+      },
+      "129195": {
+        "r": 249,
+        "g": 181,
+        "b": 94
+      },
+      "135810": {
+        "r": 84,
+        "g": 161,
+        "b": 233
+      },
+      "140298": {
+        "r": 232,
+        "g": 142,
+        "b": 101
+      },
+      "142224": {
+        "r": 198,
+        "g": 91,
+        "b": 57
+      },
+      "146862": {
+        "r": 129,
+        "g": 104,
+        "b": 209
+      },
+      "152278": {
+        "r": 108,
+        "g": 212,
+        "b": 255
+      },
+      "155969": {
+        "r": 129,
+        "g": 104,
+        "b": 209
+      },
+      "160747": {
+        "r": 59,
+        "g": 109,
+        "b": 210
+      },
+      "162010": {
+        "r": 249,
+        "g": 181,
+        "b": 94
+      },
+      "164769": {
+        "r": 129,
+        "g": 104,
+        "b": 209
+      },
+      "168904": {
+        "r": 147,
+        "g": 0,
+        "b": 19
+      },
+      "173170": {
+        "r": 129,
+        "g": 104,
+        "b": 209
+      },
+      "177150": {
+        "r": 215,
+        "g": 102,
+        "b": 108
+      },
+      "180810": {
+        "r": 108,
+        "g": 212,
+        "b": 255
+      },
+      "32791.429": {
+        "r": 232,
+        "g": 142,
+        "b": 101
+      },
+      "58772.232": {
+        "r": 249,
+        "g": 181,
+        "b": 94
+      },
+      "66833.789": {
+        "r": 249,
+        "g": 181,
+        "b": 94
+      },
+      "100700.71810937501": {
+        "r": 108,
+        "g": 212,
+        "b": 255
+      },
+      "117935.317625": {
+        "r": 147,
+        "g": 0,
+        "b": 19
+      },
+      "126626.262": {
+        "r": 59,
+        "g": 109,
+        "b": 210
+      },
+      "150762.08099999998": {
+        "r": 249,
+        "g": 181,
+        "b": 94
+      },
+      "158961.06524999999": {
+        "r": 249,
+        "g": 181,
+        "b": 94
+      }
+    }
+  },
+  {
+    "title": "アリフレーション",
+    "artist": "雨良 Amala",
+    "url:": "https://piapro.jp/t/GbYz",
+    "textAliveHistURL": "https://textalive.jp/lyrics/piapro.jp%2Ft%2FSuQO%2F20250127235813",
+    "textAliveData": [
+      "https://piapro.jp/t/SuQO/20250127235813",
+      {
+        "video": {
+          "beatId": 4694276,
+          "chordId": 2830731,
+          "repetitiveSegmentId": 2946479,
+          "lyricId": 67811,
+          "lyricDiffId": 20655
+        }
+      }
+    ],
+    "difficulty": "Hard",
+    "wordSpeed": 1000,
+    "wordMappingVariance": 400,
+    "segmentationColoursData": {
+      "0": {
+        "r": 108,
+        "g": 212,
+        "b": 255
+      }
+    }
+  },
+  {
+    "title": "インフォーマルダイブ",
+    "artist": "99piano",
+    "url:": "https://piapro.jp/t/77V2",
+    "textAliveHistURL": "https://textalive.jp/lyrics/piapro.jp%2Ft%2FPpc9%2F20241224135843",
+    "textAliveData": [
+      "https://piapro.jp/t/Ppc9/20241224135843",
+      {
+        "video": {
+          "beatId": 4694277,
+          "chordId": 2830732,
+          "repetitiveSegmentId": 2946480,
+          "lyricId": 67812,
+          "lyricDiffId": 20656
+        }
+      }
+    ],
+    "difficulty": "Intermediate",
+    "wordSpeed": 1250,
+    "wordMappingVariance": 300,
+    "segmentationColoursData": {
+      "0": {
+        "r": 249,
+        "g": 181,
+        "b": 94
+      }
+    }
+  },
+  {
+    "title": "ハロー、フェルミ。",
+    "artist": "ど～ぱみん",
+    "url:": "https://piapro.jp/t/lbO1",
+    "textAliveHistURL": "https://textalive.jp/lyrics/piapro.jp%2Ft%2FoTaJ%2F20250204234235",
+    "textAliveData": [
+      "https://piapro.jp/t/oTaJ/20250204234235",
+      {
+        "video": {
+          "beatId": 4694278,
+          "chordId": 2830733,
+          "repetitiveSegmentId": 2946481,
+          "lyricId": 67813,
+          "lyricDiffId": 20657
+        }
+      }
+    ],
+    "difficulty": "Intermediate",
+    "wordSpeed": 1200,
+    "wordMappingVariance": 300,
+    "segmentationColoursData": {
+      "0": {
+        "r": 108,
+        "g": 212,
+        "b": 255
+      }
+    }
+  },
+  {
+    "title": "パレードレコード",
+    "artist": "きさら",
+    "url:": "https://piapro.jp/t/FJ5N",
+    "textAliveHistURL": "https://textalive.jp/lyrics/piapro.jp%2Ft%2FGCgy%2F20250202202635",
+    "textAliveData": [
+      "https://piapro.jp/t/GCgy/20250202202635",
+      {
+        "video": {
+          "beatId": 4694279,
+          "chordId": 2830734,
+          "repetitiveSegmentId": 2946482,
+          "lyricId": 67814,
+          "lyricDiffId": 20658
+        }
+      }
+    ],
+    "difficulty": "Hard",
+    "wordSpeed": 1000,
+    "wordMappingVariance": 400,
+    "segmentationColoursData": {
+      "0": {
+        "r": 108,
+        "g": 212,
+        "b": 255
+      }
+    }
+  },
+  {
+    "title": "ロンリーラン",
+    "artist": "海風太陽",
+    "url:": "https://piapro.jp/t/jn89",
+    "textAliveHistURL": "https://textalive.jp/lyrics/piapro.jp%2Ft%2FCyPO%2F20250128183915",
+    "textAliveData": [
+      "https://piapro.jp/t/CyPO/20250128183915",
+      {
+        "video": {
+          "beatId": 4694280,
+          "chordId": 2830735,
+          "repetitiveSegmentId": 2946483,
+          "lyricId": 67815,
+          "lyricDiffId": 20659
+        }
+      }
+    ],
+    "difficulty": "Easy",
+    "wordSpeed": 2000,
+    "wordMappingVariance": 200,
+    "segmentationColoursData": {
+      "0": {
+        "r": 108,
+        "g": 212,
+        "b": 255
+      }
+    }
+  }
+]

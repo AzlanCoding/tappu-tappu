@@ -1,0 +1,31 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:139.0) Gecko/20100101 Firefox/139.0" version="27.1.6">
+  <diagram name="Page-1" id="5mG7IriMKr3F25HDFSuq">
+    <mxGraphModel dx="3165" dy="1495" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="RtDAVPVtIuCupv97E6z3-1" value="" style="group;" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="10" width="2440" height="2580" as="geometry" />
+        </mxCell>
+        <mxCell id="EDaBwPheSJrLSenyAs0o-8" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);strokeWidth=4;aspect=fixed;" parent="RtDAVPVtIuCupv97E6z3-1" vertex="1">
+          <mxGeometry x="932.9411764705885" y="2131.3043478260875" width="545.0331894223007" height="363.3554596148669" as="geometry" />
+        </mxCell>
+        <mxCell id="EDaBwPheSJrLSenyAs0o-7" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#000000,#000000);fillColor=light-dark(#FFFFFF,#FFFFFF);strokeWidth=4;aspect=fixed;" parent="RtDAVPVtIuCupv97E6z3-1" vertex="1">
+          <mxGeometry x="1106.3725490196082" y="1865.620434782609" width="215.74230414632729" height="396.82958133188663" as="geometry" />
+        </mxCell>
+        <mxCell id="EDaBwPheSJrLSenyAs0o-1" value="" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=75;fillColor=none;" parent="RtDAVPVtIuCupv97E6z3-1" vertex="1">
+          <mxGeometry y="168.2635922330097" width="2439.989316566766" height="1735.4257281553398" as="geometry" />
+        </mxCell>
+        <mxCell id="EDaBwPheSJrLSenyAs0o-2" value="" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#000000,#000000);fillColor=light-dark(#FFFFFF,#FFFFFF);strokeWidth=12;aspect=fixed;" parent="RtDAVPVtIuCupv97E6z3-1" vertex="1">
+          <mxGeometry x="989.7150980392162" y="32.01" width="431.48460829265457" height="136.25829735557517" as="geometry" />
+        </mxCell>
+        <mxCell id="EDaBwPheSJrLSenyAs0o-3" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=none;strokeWidth=12;" parent="RtDAVPVtIuCupv97E6z3-1" vertex="1">
+          <mxGeometry x="1288.7347058823532" y="60.05347826086958" width="90.83886490371673" height="90.83886490371673" as="geometry" />
+        </mxCell>
+        <mxCell id="EDaBwPheSJrLSenyAs0o-9" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=light-dark(#FFFFFF,#FFFFFF);aspect=fixed;" parent="RtDAVPVtIuCupv97E6z3-1" vertex="1">
+          <mxGeometry x="1094.4117647058827" y="2313.5869565217404" width="238.45202037225644" height="68.12914867778758" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html data-theme="dark" lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta http-equiv='cache-control' content='no-cache'>
+    <meta http-equiv='expires' content='0'>
+    <meta http-equiv='pragma' content='no-cache'>
+    <title>タップタップ</title>
+    <link rel="stylesheet "href="./assets/bulma.min.css">
+    <link rel="stylesheet" href="./assets/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=camera_video" />
+  </head>
+  <body>
+    <div id="cursor-container">
+      <!-- <div id="left-hand-cursor" class="cursor"></div>
+      <div id="right-hand-cursor" class="cursor"></div> -->
+      <div id="cursor-msg" 
+        data-jp="カメラに映る位置に立ってください！"
+        data-en="Please Stand in the view of the camera!"
+      >Please Stand in the view of the camera!</div>
+    </div>
+    <div id="notifications">
+      <!--article class="message is-danger">
+        <div class="message-header">
+          Error
+          <button class="delete" onclick="closeNotifi(this)"></button>
+        </div>
+        <div class="message-body">Test Error</div>
+      </article-->
+    </div>
+
+
+    <!--START PAGE 1-->
+    <section id="pg1" class="hero is-primary is-fullheight pageContain">
+      <div class="hero-body pg1MainContain">
+        <div class="container has-text-centered">
+          <p class="title">タップタップ</p>
+          <p class="subtitle is-4"
+            data-jp="初音ミク「マジカルミライ 2025」プログラミング・コンテスト"
+            data-en='Hatsune Miku "Magical Mirai 2025" Programming Contest'
+          >Hatsune Miku "Magical Mirai 2025" Programming Contest</p>
+          <button id="startBtn" class="button is-success is-large" data-en="Start" data-jp="開始">Start</button>
+        </div>
+        <button id="settingsBtn" class="settingsBtn">
+          <!-- This is the settings icon from Google Material Design Icons which you can also find at ./assets/icons/settings_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg -->
+          <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#2e333d">
+            <path d="m370-80-16-128q-13-5-24.5-12T307-235l-119 50L78-375l103-78q-1-7-1-13.5v-27q0-6.5 1-13.5L78-585l110-190 119 50q11-8 23-15t24-12l16-128h220l16 128q13 5 24.5 12t22.5 15l119-50 110 190-103 78q1 7 1 13.5v27q0 6.5-2 13.5l103 78-110 190-118-50q-11 8-23 15t-24 12L590-80H370Zm70-80h79l14-106q31-8 57.5-23.5T639-327l99 41 39-68-86-65q5-14 7-29.5t2-31.5q0-16-2-31.5t-7-29.5l86-65-39-68-99 42q-22-23-48.5-38.5T533-694l-13-106h-79l-14 106q-31 8-57.5 23.5T321-633l-99-41-39 68 86 64q-5 15-7 30t-2 32q0 16 2 31t7 30l-86 65 39 68 99-42q22 23 48.5 38.5T427-266l13 106Zm42-180q58 0 99-41t41-99q0-58-41-99t-99-41q-59 0-99.5 41T342-480q0 58 40.5 99t99.5 41Zm-2-140Z"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <div id="webcamSelectModal" class="modal">
+      <div class="modal-background"></div>
+      <div class="modal-card">
+        <header class="modal-card-head">
+          <p class="modal-card-title" data-jp="ウェブカメラを選択" data-en="Select Webcam">Select Webcam</p>
+          <button class="delete" aria-label="close"></button>
+        </header>
+        <section class="modal-card-body" style="overflow-y: clip">
+          <video id="webcamIn"></video>
+        </section>
+        <footer class="modal-card-foot">
+          <div class="buttons" style="width: 100%;">
+            <div class="select">
+              <select id="videoSource"></select>
+            </div>
+            <button id="webcamConfirmBtn" class="button is-success" style="margin-left: auto;" disabled data-jp="ゲーム開始！" data-en="Let's Go!">Let's Go!</button>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <div id="webcamPermitReqModal" class="modal">
+      <div class="modal-background"></div>
+      <div class="modal-card">
+        <header class="modal-card-head">
+          <p class="modal-card-title" data-jp="アクセス許可" data-en="Permission Required">Permission Required</p>
+          <button class="delete" aria-label="close"></button>
+        </header>
+        <section class="modal-card-body">
+          <p class="title" data-jp="ウェブカメラの許可が必要です" data-en="Webcam Permission Required">Webcam Permission Required</p>
+          <p class="subtitle" style="margin-bottom: 0"
+            data-jp="このゲームは、ポーズを検出するためにウェブカメラと端末上の機械学習を使用します。"
+            data-en="This game will make use of your webcam and on device machine learning to detect your pose so that you can play the game."
+          >
+            This game will make use of your webcam and on device machine learning to detect your pose so that you can play the game.
+          </p>
+          <p class="subtitle" style="margin-bottom: 0;font-weight: bolder;"
+            data-jp="映像は端末内で処理され、外部サーバーには送信されません。"
+            data-en="The footage is processed on your device and is not sent to external servers."
+          >
+            The footage is processed on your device and is not sent to external servers.
+          </p>
+          <p class="subtitle"
+            data-jp="このサイトにウェブカメラのアクセスを許可してください。"
+            data-en="Please grant access to the webcam for this site."
+          >
+            Please grant access to the webcam for this site.
+          </p>
+        </section>
+        <footer class="modal-card-foot" style="justify-content: right">
+          <div class="buttons is-right">
+            <button id="webcamReqBtn" class="button is-success" data-jp="許可します" data-en="Grant Access">Grant Access</button>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <div id="webcamBlockedModal" class="modal">
+      <div class="modal-background"></div>
+      <div class="modal-card" style="border-end-end-radius: var(--bulma-modal-card-foot-radius);border-end-start-radius: var(--bulma-modal-card-foot-radius);">
+        <header class="modal-card-head">
+          <p class="modal-card-title" data-jp="ウェブカメラの許可がブロックされています" data-en="Webcam Permission Blocked">Webcam Permission Blocked</p>
+          <button class="delete" aria-label="close"></button>
+        </header>
+        <section class="modal-card-body">
+          <p class="title" data-jp="ウェブカメラの許可がブロックされています" data-en="Webcam Permission Blocked">Webcam Permission Blocked</p>
+          <p class="subtitle"
+            data-jp="以前にウェブカメラのアクセスを拒否したため、ブラウザのURL横にあるアイコンをクリックし、「権限をリセット」を選んでから、このページを再読み込みしてください。"
+            data-en="You have previously denyed webcam access, please click on the icon next to the URL in your browser and click 'Reset permission', then reload this webpage."
+          >
+            You have previously denyed webcam access, please click on the icon next to the URL in your browser and click 'Reset permission', then reload this webpage.
+          </p>
+          <a id="useTouchCursorModeLink" data-jp="代わりにタッチ・カーソルモードを使う" data-en="Use touch/cursor mode instead">Use touch/cursor mode instead</a>
+        </section>
+        <!-- <footer class="modal-card-foot"></footer> -->
+      </div>
+    </div>
+
+    <div id="selectGameModeModal" class="modal">
+      <div class="modal-background"></div>
+      <div class="modal-card">
+        <header class="modal-card-head">
+          <p class="modal-card-title" data-jp="ゲームモードを選択" data-en="Select Game Mode">Select Game Mode</p>
+          <button class="delete" aria-label="close"></button>
+        </header>
+        <section class="modal-card-body">
+          <div class="field">
+            <label class="label" data-jp="言語" data-en="Language">Language</label>
+            <div class="tabs is-toggle is-toggle-rounded">
+              <ul>
+                <li id="lang-jp-btn" class="lang-btn is-active" data-lang="jp">
+                  <a>
+                    <span>日本語</span>
+                  </a>
+                </li>
+                <!-- <li id="lang-cn-btn" class="lang-btn" data-lang="cn">
+                  <a>
+                    <span>简体中文</span>
+                  </a>
+                </li> -->
+                <li id="lang-en-btn" class="lang-btn" data-lang="en">
+                  <a>
+                    <span>English</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <!-- <div class="control">
+              <div class="select">
+                <select id="gameLangSelect">
+                  <option selected value="jp">日本語</option>
+                  <option value="en">English</option>
+                </select>
+              </div>
+            </div> -->
+          </div>
+          <div class="field">
+            <label class="label" style="margin-bottom: 0;" data-jp="ゲームモード" data-en="Game Mode">Game Mode</label>
+            <p class="help" style="margin-bottom: calc(var(--bulma-label-spacing) * 2); margin-top: 0;" data-jp="下のいずれかのゲームモードを選んでください。" data-en="Please select one of the game modes below.">Please select one of the game modes below.</p>
+            <div class="control gameModeOptionContainer">
+              <div class="card gameModeOption">
+                <!-- <div class="card-image">
+                  <figure class="image is-4by3">
+                    <img
+                      src="https://bulma.io/assets/images/placeholders/1280x960.png"
+                      alt="Placeholder image"
+                    />
+                  </figure>
+                </div> -->
+                <div class="card-content">
+                  <div class="media">
+                    <div class="media-content">
+                      <p class="title is-4" data-jp="タッチ・カーソルモード" data-en="Touch Screen/ Cursor Mode">Touch Screen/ Cursor Mode</p>
+                      <p class="subtitle is-6" style="margin-bottom: 0;" data-jp="スマートフォン、タブレット、ノートパソコン（低スペック）におすすめです。" data-en="Recommended for Phones, Tablets and low-end Laptops.">Recommended for Phones, Tablets and low-end Laptops.</p>
+                      <!-- <p class="subtitle is-6" data-jp="タッチスクリーンやマウスでプレイします。" data-en="Use your touch screen or mouse to play.">Use your touch screen or mouse to play.</p> -->
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="card gameModeOption" id="webcamGameOption">
+                <!-- <div class="card-image">
+                  <figure class="image is-4by3">
+                    <img
+                    src="https://bulma.io/assets/images/placeholders/1280x960.png"
+                    alt="Placeholder image"
+                    />
+                  </figure>
+                </div> -->
+                <div class="card-content">
+                  <div class="media">
+                    <div class="media-content">
+                      <p class="title is-4" data-jp="ウェブカメラモード" data-en="Webcam Mode">Webcam Mode</p>
+                      <p class="subtitle is-6" style="margin-bottom: 0;" data-jp="ノートパソコンやデスクトップパソコンにおすすめです。" data-en="Recommended for Laptops & Desktop Computers.">Recommended for Laptops & Desktop Computers.</p>
+                      <!-- <p class="subtitle is-6" data-jp="ウェブカメラでプレイします。" data-en="Use webcam to play.">Use webcam to play.</p> -->
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <footer class="modal-card-foot" style="justify-content: right;">
+          <div class="buttons">
+            <button id="gameModeBtn" class="button is-success" disabled data-jp="次へ" data-en="Next">Next</button>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <div id="takingSomeTimeModal" class="modal">
+      <div class="modal-background"></div>
+      <div class="modal-card" style="border-end-end-radius: var(--bulma-modal-card-foot-radius);border-end-start-radius: var(--bulma-modal-card-foot-radius);">
+        <header class="modal-card-head">
+          <p class="modal-card-title" id="takingSomeTimeModalTitle">Loading...</p>
+          <!-- <button class="delete" aria-label="close"></button> -->
+        </header>
+        <section class="modal-card-body">
+          <p
+            data-jp="ゲームを読み込み中です。しばらくお待ちください…"
+            data-en="The game is still being loaded. Please wait..."
+          >The game is still being loaded. Please wait...</p>
+          <p
+            data-jp="5分以上この画面が続く場合は、ページを再読み込みしてください。"
+            data-en="Please try to refresh the page if you are stuck on this page for more than 5 minutes."
+          >Please try to refresh the page if you are stuck on this page for more than 5 minutes.</p>
+        </section>
+      </div>
+    </div>
+
+    <div id="settingsModal" class="modal">
+      <div class="modal-background"></div>
+      <div class="modal-card" style="border-end-end-radius: var(--bulma-modal-card-foot-radius);border-end-start-radius: var(--bulma-modal-card-foot-radius);">
+        <header class="modal-card-head">
+          <p class="modal-card-title" id="takingSomeTimeModalTitle" data-jp="設定" data-en="Settings">Settings</p>
+          <button class="delete" aria-label="close"></button>
+        </header>
+        <section class="modal-card-body" style="padding-top: 1em;">
+          <fieldset>
+            <legend class="label is-large" data-jp="一般設定" data-en="General Settings">General Settings</legend>
+            <div class="field">
+              <label class="label" data-jp="言語" data-en="Language">Language</label>
+              <div class="tabs is-toggle is-toggle-rounded">
+                <ul>
+                  <li id="lang-jp-btn-2" class="lang-btn-2 is-active" data-lang="jp">
+                    <a>
+                      <span>日本語</span>
+                    </a>
+                  </li>
+                  <!-- <li id="lang-cn-btn" class="lang-btn" data-lang="cn">
+                    <a>
+                      <span>简体中文</span>
+                    </a>
+                  </li> -->
+                  <li id="lang-en-btn-2" class="lang-btn-2" data-lang="en">
+                    <a>
+                      <span>English</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </fieldset>
+          <!-- <label class="label is-large" style="margin-top: 1em; margin-bottom: .25em;">Webcam Mode Settings</label> -->
+          <fieldset>
+            <legend class="label is-large" data-jp="ウェブカメラモード設定" data-en="Webcam Mode Settings">Webcam Mode Settings</legend>
+            <div class="field">
+              <label class="label" style="margin-bottom: 0;">FPS</label>
+              <div class="control">
+                <label class="checkbox is-large" style="user-select: none;">
+                  <input id="FPSCheckbox" type="checkbox"><span data-jp=" FPS（フレーム数）カウンターを表示" data-en=" Show FPS (Frames Per Second) Counter"> Show FPS (Frames Per Second) Counter</span>
+                </label>
+              </div>
+            </div>
+            <div class="field">
+              <label class="label" style="margin-bottom: 0;" data-jp="ポーズ検出モデル" data-en="Pose Detection Model">Pose Detection Model</label>
+              <!-- <p class="help" style="margin-bottom: 0; margin-top: 0;">Change this setting to</p> -->
+              <p class="help" style="margin-bottom: var(--bulma-label-spacing); margin-top: 0;" data-jp="この設定を変更すると、処理速度または精度が改善されます。設定を変更するには、ゲームの再起動が必要です。" data-en="Change this setting to make the game faster or more accurate. Changing this setting will require restarting the game.">Change this setting to make the game faster or more accurate. Changing this setting will require restarting the game.</p>
+              <div class="field has-addons">
+                <p class="control" style="width: 100%;">
+                  <span class="select" style="width: 100%;">
+                    <select style="width: 100%;" id="poseModelSelect">
+                      <option value="blazepose-heavy" data-jp="Mediapipe BlazePose Heavy【最高精度】" data-en="Mediapipe BlazePose Heavy [Most Accurate]">Mediapipe BlazePose Heavy [Most Accurate]</option>
+                      <option value="blazepose-full" data-jp="Mediapipe BlazePose Full【高精度】" data-en="Mediapipe BlazePose Full [Accurate]">Mediapipe BlazePose Full [Accurate]</option>
+                      <option value="blazepose-lite" data-jp="Mediapipe BlazePose Lite【高速】" data-en="Mediapipe BlazePose Lite [Fast]">Mediapipe BlazePose Lite [Fast]</option>
+                      <option value="movenet-thunder" data-jp="MoveNet Thunder（背景除去なし）【より高速】" data-en="MoveNet Thunder (No Background Removal) [Faster]">MoveNet Thunder (No Background Removal) [Faster]</option>
+                      <option value="movenet-lightning" data-jp="MoveNet Lightning（背景除去なし）【最速】" data-en="MoveNet Lightning (No Background Removal) [Fastest]">MoveNet Lightning (No Background Removal) [Fastest]</option>
+                    </select>
+                  </span>
+                </p>
+                <p class="control">
+                  <button id="modelChangeSaveBtn" class="button is-warning" disabled data-jp="アプリを再起動" data-en="Restart App">
+                    Restart App
+                  </button>
+                </p>
+              </div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend class="label is-large" data-jp="アプリ情報" data-en="App Info">App Info</legend>
+            <div class="field">
+              <p class="label is-large" style="margin-bottom: 0;">タップタップ</p>
+              <p class="help" style="margin-bottom: var(--bulma-label-spacing); margin-top: 0; font-size: 1rem;">v1.0.0</p>
+              <p class="label" style="display: inline; margin-bottom: 0; font-weight: 400;" data-jp="作成：" data-en="Created by ">Created by </p><p style="display: inline;"><a href="https://azlancoding.github.io/" target="_blank">AzlanCoding</a></p><br>
+              <p class="label" style="display: inline; font-weight: 400" data-jp="ウェブカメラの説明画像：" data-en="Webcam Instructional Images by ">Webcam Instructional Images by </p><p style="display: inline;"><a href="https://www.youtube.com/@cFanera" target="_blank">cFanera</a></p>
+            </div>
+          </fieldset>
+        </section>
+      </div>
+    </div>
+    <!--END PAGE 1-->
+
+
+    <!--START PAGE 2-->
+    <section id="pg2" class="hero is-fullheight pageContain hidden">
+      <div class="poseBase">
+        <video id="baseCameraIn"></video>
+        <canvas id="canvas"></canvas>
+      </div>
+      <!-- <div id="pg2-container">
+        <div id="dummy-cursor" class="cursor"></div>
+        <p id="dominant-hand-msg" class="title">Raise your dominant hand to get started!</p>
+        <div class="hand-option-container" id="left-hand-container">
+          <p class="title is-4">Left Handed</p>
+        </div>
+        <div class="hand-option-container" id="right-hand-container">
+          <p class="title is-4">Right Handed</p>
+        </div>
+      </div> -->
+    </section>
+    <!--END PAGE 2-->
+
+    <div id="rotate-device-overlay">
+      <p>Please rotate your device such that it is landscape.</p>
+      <p>画面を横向きにしてください。</p>
+    </div>
+
+
+    <script src="./assets/script.js" type="module"></script>
+  </body>
+</html>
