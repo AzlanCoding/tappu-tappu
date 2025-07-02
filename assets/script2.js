@@ -16,9 +16,16 @@ function main(){
   let fullscreenToggled = false;
   const handleInput = (event) => {
     const canvasLoc = document.getElementById('mainCanvas').getBoundingClientRect();
-    if (event.pointerType === 'mouse'){
-      cursor_x = (event.clientX - canvasLoc.left)/window.innerWidth*canvas.width;
-      cursor_y = (event.clientY - canvasLoc.top)/window.innerHeight*canvas.height;
+    // console.log(event.pointerType)
+    // console.log(event.pressure)
+    if (event.pointerType === 'mouse' || event.pointerType === 'pen'){
+      if (event.pressure && event.pressure > 0.1){
+        handleInput3(event)
+      }
+      else{
+        cursor_x = (event.clientX - canvasLoc.left)/window.innerWidth*canvas.width;
+        cursor_y = (event.clientY - canvasLoc.top)/window.innerHeight*canvas.height;
+      }
     }
     else{
       cursor_x = undefined;
@@ -65,7 +72,7 @@ function main(){
     // const existingCursorFound = false;
     for (let j = 0; j < touch_cursors.length; j++){
       if (touch_cursors[j].x == current_click_cursor_x && touch_cursors[j].y == current_click_cursor_y){
-        existingCursorFound = true;
+        // existingCursorFound = true;
         touch_cursors[j].creationTimestamp = undefined;
         return;
       }
