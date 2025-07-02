@@ -203,7 +203,7 @@ async function initUtils() {
     console.info("MEDIAPIPE UTILS READY")
   }
   catch (e){
-    notifi('is-danger', "Error", `The game has failed to initialise. Please try to refresh the page.\n${e}`)
+    notifi('is-danger', "Error", `ゲームの初期化に失敗しました。ページを再読み込みしてみてください。<br>The game has failed to initialise. Please try to refresh the page.<br>${e}`)
     console.error(e);
   }
 }
@@ -442,7 +442,7 @@ async function page2Init() {
     await predictWebcam();
   }
   catch (e) {
-    notifi('is-danger', 'Error', 'A fatal error has occured. <br>Please refresh the page!')
+    notifi('is-danger', 'Error', `重大なエラーが発生しました。ページを再読み込みしてください！<br>A fatal error has occured. Please refresh the page!<br>${e}`)
     throw e;
   }
   activePageEventLoop = (landmarks) => {
