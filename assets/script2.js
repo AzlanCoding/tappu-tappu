@@ -120,6 +120,7 @@ function main(){
   }
 
   const lang = (new URLSearchParams(window.location.search)).get('lang');
+  document.documentElement.setAttribute('lang', ['en', 'jp'].includes(lang) ? lang : 'jp');
   const game = new MainGame(canvasCtx, ...resizeCanvas(), 'touch-cursor', ['en', 'jp'].includes(lang) ? lang : 'jp');
   document.addEventListener("dblclick", () => {
     if (game.currentlyActiveScreen != 'game'){

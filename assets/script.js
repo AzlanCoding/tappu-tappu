@@ -76,6 +76,7 @@ function updateLang(){
   $(".lang-btn-2").removeClass("is-active");
   $(`#lang-${currentLang}-btn`).addClass("is-active");
   $(`#lang-${currentLang}-btn-2`).addClass("is-active");
+  document.documentElement.setAttribute('lang', ['en', 'jp'].includes(currentLang) ? currentLang : 'jp');
 }
 function stopCamStream() {
   if (activeCamStream) {
