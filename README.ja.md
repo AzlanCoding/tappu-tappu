@@ -1,6 +1,8 @@
 # タップタップ
 [「初音ミク『マジカルミライ 2025』」プログラミング・コンテスト](https://magicalmirai.com/2025/procon/index.html)応募作品です。<br>
 Produced for [Hatsune Miku "Magical Mirai 2025" Programming Contest](https://magicalmirai.com/2025/procon/index_en.html).
+<br><br>
+[Click here for English](README.md)
 
 ## 重要なお知らせ：ウェブカメラモードは HTTPS または localhost 環境でのみ動作します
 ## 概要
@@ -81,3 +83,7 @@ Parcel の詳細は [https://parceljs.org/](https://parceljs.org/) をご覧く�
 ## parcel-reporter-static-files-copy  
 [MITライセンス](https://github.com/elwin013/parcel-reporter-static-files-copy/blob/master/LICENSE) のもとで提供されています。  
 詳細は [https://github.com/elwin013/parcel-reporter-static-files-copy](https://github.com/elwin013/parcel-reporter-static-files-copy) をご覧ください。
+## TextAlive App API
+![TextAlive](https://i.gyazo.com/thumb/1000/5301e6f642d255c5cfff98e049b6d1f3-png.png)
+TextAlive App API は、音楽に合わせてタイミングよく歌詞が動くWebアプリケーション（リリックアプリ）を開発できるJavaScript用のライブラリです。
+TextAlive App API について詳しくはWebサイト [TextAlive for Developers](https://developer.textalive.jp/) をご覧ください。

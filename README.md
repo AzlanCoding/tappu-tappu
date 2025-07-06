@@ -1,6 +1,8 @@
 # タップタップ
 [「初音ミク『マジカルミライ 2025』」プログラミング・コンテスト](https://magicalmirai.com/2025/procon/index.html)応募作品です。<br>
 Produced for [Hatsune Miku "Magical Mirai 2025" Programming Contest](https://magicalmirai.com/2025/procon/index_en.html).
+<br><br>
+[日本語はこちらをクリック](README.ja.md)
 
 ## IMPORTANT NOTE: WEBCAM MODE WILL ONLY WORK IF HTTPS OR LOCALHOST
 ## About
@@ -70,3 +72,7 @@ Yusei Magic Font at `assets/fonts/Yusei Magic` folder are downloaded from [Googl
 Licensed under [MIT License](https://github.com/parcel-bundler/parcel/blob/v2/LICENSE). See Parcel at [https://parceljs.org/](https://parceljs.org/) 
 ## parcel-reporter-static-files-copy
 Licensed under [MIT License](https://github.com/elwin013/parcel-reporter-static-files-copy/blob/master/LICENSE). See parcel-reporter-static-files-copy at [https://github.com/elwin013/parcel-reporter-static-files-copy](https://github.com/elwin013/parcel-reporter-static-files-copy) 
+## TextAlive App API
+![TextAlive](https://i.gyazo.com/thumb/1000/5301e6f642d255c5cfff98e049b6d1f3-png.png)
+TextAlive App API is a JavaScript library that allows you to develop web applications (lyric apps) that display lyrics in time with the music. 
+For more information about TextAlive App API, please visit the [TextAlive for Developers](https://developer.textalive.jp/) website.
