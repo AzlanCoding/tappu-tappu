@@ -243,7 +243,7 @@ function main(){
 
 
 $(() => {
-  (new FontFace('Yusei Magic', 'url(\'/assets/fonts/Yusei Magic/YuseiMagic-Regular.ttf\')', { style: 'normal', weight: 400 })).load().then((font) => {
+  (new FontFace('Yusei Magic', 'url(\'./assets/fonts/Yusei Magic/YuseiMagic-Regular.ttf\')', { style: 'normal', weight: 400 })).load().then((font) => {
     document.fonts.add(font);
     main();
   })

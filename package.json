@@ -11,7 +11,7 @@
     "test2": "parcel cursor.html",
     "test3": "parcel ./test/test3.html",
     "test4": "parcel ./songColorBuilder.html",
-    "build": "parcel build index.html cursor.html"
+    "build": "parcel build index.html cursor.html --public-url ./"
   },
   "keywords": [],
   "author": "",

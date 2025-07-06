@@ -115,7 +115,7 @@ async function initUtils() {
             else if (poseModel === 'blazepose'){
               poseLandmarker = await poseDetection.createDetector(poseDetection.SupportedModels.BlazePose, {
                 runtime: 'mediapipe',
-                solutionPath: 'mediapipeAssets',
+                solutionPath: './mediapipeAssets',
                 modelType: poseModelMode,
                 enableSmoothing: true,
                 enableSegmentation: true,
@@ -137,7 +137,7 @@ async function initUtils() {
             else if (poseModel === 'blazepose'){
               poseLandmarker = await poseDetection.createDetector(poseDetection.SupportedModels.BlazePose, {
                 runtime: 'mediapipe',
-                solutionPath: 'mediapipeAssets',
+                solutionPath: './mediapipeAssets',
                 modelType: poseModelMode,
                 enableSmoothing: true,
                 enableSegmentation: true,
@@ -156,12 +156,12 @@ async function initUtils() {
         async (resolve, reject) => {
           try {
             // FONT MAY RANDOMLY FAIL TO LOAD DURING TESTING, SEE https://stackoverflow.com/a/58689370/18573662
-            await fetch('/assets/fonts/Yusei Magic/YuseiMagic-Regular.ttf');
+            await fetch('./assets/fonts/Yusei Magic/YuseiMagic-Regular.ttf');
             let attemptCount = 0;
             let fontLoaded = false;
             while (!fontLoaded && attemptCount <= 5){
               try{
-                const font = await (new FontFace('Yusei Magic', 'url(\'/assets/fonts/Yusei Magic/YuseiMagic-Regular.ttf\')', { style: 'normal', weight: 400 })).load()
+                const font = await (new FontFace('Yusei Magic', 'url(\'./assets/fonts/Yusei Magic/YuseiMagic-Regular.ttf\')', { style: 'normal', weight: 400 })).load()
                 document.fonts.add(font);
                 fontLoaded = true;
               }
