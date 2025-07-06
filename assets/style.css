@@ -1,3 +1,5 @@
+ @import '../node_modules/bulma/css/bulma.css';
+
 :root {
   color-scheme: dark;
   --mirror: -1;
@@ -99,6 +101,16 @@ html.load-finish *{
   rotate: 360deg;
   background-color: rgba(0, 0, 0, .1);
 }
+#pg1 .pg1MainContain .settingsBtn svg{
+  width: 24px;
+  height: 24px;
+  transition: all 0.5s;
+}
+#pg1 .pg1MainContain .settingsBtn:hover svg{
+  width: 36px;
+  height: 36px;
+}
+
 
 #selectGameModeModal .gameModeOptionContainer{
   display: flex;
