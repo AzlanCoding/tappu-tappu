@@ -10,6 +10,8 @@ Inspired by Osu and Dance Evolution, **Tappu Tappu** is a fun interactive game t
 If you are using a phone, tablet, or a old laptop, you can still play Tappu Tappu in cursor/touch mode.<br><br>
 Tappu Tappu uses on-device machine learning that utilises the latest technologies to do motion capture in real time. Therefore the default settings in this game are optimized for those with the latest technologies. But you can always change these settings to suit your needs if you are using an older device.<br><br>
 Special thanks to my younger sister, Aliza, for helping me draw the images for the webcam mode instructions.
+<br>
+**Additional Note:** The game might be easier to play while standing up, but you can also play it while sitting down. 
 <br><br>
 [Demonstration Video](https://youtu.be/S5lHWwEp6iE)
 
