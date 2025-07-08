@@ -25,7 +25,7 @@ Able to run on most modern devices. However, the game may randomly get stuck on 
 ## Webcam Version (With Default Settings)
 - Runs Perfectly (60 FPS) on Fully Charged Apple Macbook Air with M1 Chip.
 - Runs smoothly (About 28FPS+) on modern gaming laptops **with power saver off** (Tested on laptop with 20 Core i7, 13th Gen + RTX 3050 6GB Laptop GPU).
-- Mid-range laptops runs the app at 12 FPS+.
+- Mid-range laptops runs the app at around 10 FPS, app will also sometimes crash due to `playerPosition` stuck at `0` (Bug could not be fixed).
 
 # Installation
 ```
