@@ -1,55 +1,14 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0">
-  <meta http-equiv='cache-control' content='no-cache'>
-  <meta http-equiv='expires' content='0'>
-  <meta http-equiv='pragma' content='no-cache'>
-  <title>タップタップ</title>
-  <style>
-    #rotate-device-overlay{
-      position: absolute;
-      /* width: 100vw;
-      height: 100vh; */
-      inset: 0;
-      padding: 1em;
-      font-size: 2em;
-      text-align: center;
-      background: rgba(0,0,0,0.45);
-      backdrop-filter: blur(0px);
-      opacity: 0;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      transition: all 0.5s;
-      pointer-events: none;
-      z-index: 41;
-      color: white;
-    }
-    @media all and (orientation:portrait) {
-      #rotate-device-overlay{
-        backdrop-filter: blur(5px);
-        opacity: 1;
-        pointer-events: all;
-      }
-    }
-  </style>
-</head>
-
-<body style="margin: 0; position: relative; width: 100vw; height: 100vh; overflow: hidden;touch-action: none;">
-  <canvas id="mainCanvas" style="position: absolute; inset: 0; width: 100dvw; height: 100dvh; user-select: none;"></canvas>
-  <div style="position: absolute; inset: 0;width: 100dvw; height: 100dvh; background: rgba(0,0,0,0.35); backdrop-filter: blur(5px); display: flex; flex-direction: column; align-items: center; justify-content: center; pointer-events: all;">
-    <p id="loadingIndicator" style="font-size: 4em; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: white;"><strong>Loading...</strong></p>
-    <button id="startBtn" style="display: none; font-size: 4em; text-transform: uppercase; border-radius: 8px; box-shadow: 4px 4px 10px 2px rgba(0,0,0,0.75); cursor: pointer; user-select: none;">Start</button>
+<!DOCTYPE html><html lang=en><script type=importmap>{"imports":{"5IZRN":"./main.630a683c.js","d8Ia4":"./webfontloader.5ffd2d1f.js"}}</script><script type=module src=mirai.c2367a7b.js></script><meta charset=UTF-8><meta name=viewport content="width=device-width,initial-scale=1.0"><meta http-equiv=cache-control content=no-cache><meta http-equiv=expires content=0><meta http-equiv=pragma content=no-cache><title>タップタップ</title><style>#rotate-device-overlay{text-align:center;backdrop-filter:blur();opacity:0;pointer-events:none;z-index:41;color:#fff;background:#00000073;flex-direction:column;justify-content:center;align-items:center;padding:1em;font-size:2em;transition:all .5s;display:flex;position:absolute;inset:0}@media (orientation:portrait){#rotate-device-overlay{backdrop-filter:blur(5px);opacity:1;pointer-events:all}}</style><body style=touch-action:none;width:100vw;height:100vh;margin:0;position:relative;overflow:hidden>
+  <canvas id=mainCanvas style=user-select:none;width:100dvw;height:100dvh;position:absolute;inset:0></canvas>
+  <div style=backdrop-filter:blur(5px);pointer-events:all;background:#00000059;flex-direction:column;justify-content:center;align-items:center;width:100dvw;height:100dvh;display:flex;position:absolute;inset:0>
+    <p id=loadingIndicator style="color:#fff;font-family:Franklin Gothic Medium,Arial Narrow,Arial,sans-serif;font-size:4em"><strong>Loading...</strong></p>
+    <button id=startBtn style="text-transform:uppercase;cursor:pointer;user-select:none;border-radius:8px;font-size:4em;display:none;box-shadow:4px 4px 10px 2px #000000bf">Start</button>
   </div>
 
-  <div id="rotate-device-overlay">
+  <div id=rotate-device-overlay>
     <p>Please rotate your device such that it is landscape.</p>
   </div>
-  <script src="/assets/script2.js" type="module"></script>
-</body>
+  <script src=cursor.142ce4ec.js type=module></script>
 
-</html>
+
+
